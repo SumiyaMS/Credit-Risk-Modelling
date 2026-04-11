@@ -72,7 +72,7 @@ Risk TierScore RangeActionLow Risk750–900Standard rateMedium Risk600–749Risk
 
 Risk-based pricing uses Loss Given Default (LGD) estimates to assign appropriate interest rate premiums per segment.
 
-Tech Stack
+Tech Stack:
 ToolPurposePython 3.10Core languagePandas, NumPyData manipulationMatplotlibVisualisationScikit-LearnML modelling (Logistic Regression, SMOTE)TableauInteractive dashboard (risk tier breakdown).
 
 Business Impact
